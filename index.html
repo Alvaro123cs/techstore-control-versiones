@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore — Tienda de Tecnología</title>
+  <meta name="description" content="Tu tienda de tecnología de confianza. Productos innovadores al mejor precio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVBAR
+  ============================================ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">TechStore</a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="active">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-search">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Buscar productos…" aria-label="Buscar productos">
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================
+       HERO
+  ============================================ -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Lo último en <span class="gradient-text">tecnología</span></h1>
+      <p>Descubre los productos más innovadores del mercado con los mejores precios y envío rápido a todo el país.</p>
+      <a href="#productos" class="btn-primary">Comprar ahora</a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRODUCTOS
+  ============================================ -->
+  <section class="products" id="productos">
+    <div class="container">
+      <h2>Productos destacados</h2>
+      <p class="section-subtitle">Explora nuestra selección de productos tecnológicos</p>
+
+      <div id="searchResults" class="search-info"></div>
+
+      <div id="productsGrid" class="products-grid">
+        <!-- Generado por JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+  ============================================ -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>TechStore</h3>
+          <p>Tu tienda de tecnología de confianza. Innovación y calidad al mejor precio.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Enlaces</h4>
+          <a href="#hero">Inicio</a>
+          <a href="#productos">Productos</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p>contacto@techstore.com</p>
+          <p>+1 (555) 123-4567</p>
+          <p>Lun–Vie 9:00–18:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TechStore. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
